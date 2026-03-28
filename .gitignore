@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+vite-dev.stdout.log
+vite-dev.stderr.log
+vite-preview.stdout.log
+vite-preview.stderr.log
+.vercel/
